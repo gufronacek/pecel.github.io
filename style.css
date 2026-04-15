@@ -1,0 +1,267 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: Arial,sans-serif;
+     line-height: 1.6;
+     color: #333;
+}
+
+header{
+    background: white;
+    box-shadow: 0 2px 10px #ddd;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+nav{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #2E7D32;
+}
+.span-1{
+    color: black;
+}
+ul{
+    display: flex;
+    list-style: none;
+    font-weight: bold;
+    align-items: center;
+}
+ul li{
+    margin-right: 30px;
+    top: 5px;
+}
+ul a{
+    text-decoration: none;
+    color: #2E7D32;
+    
+}
+ul a:hover{
+    color: #4CAF50;
+}
+.home{
+    margin-top: 50px;
+    background-image: url(f0.jpeg);
+    min-height: 100vh;
+    display: flex;
+    align-items:center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.content{
+    margin-top: 100px;
+    margin-left: 300px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgb(0, 0,0,0.1);
+}
+.judul-home{
+    color: white;  
+    font-weight: bold;
+    font-size: 30px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+.home a{
+    top: 100px;
+    background: #2E7D32;
+    padding: 10px;
+    list-style: none;
+}
+.home p{
+    margin-bottom: 30px;
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+    font-size: 18px;
+}
+.button{
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+}
+
+.services{
+    margin-top: 20px;
+    padding: 40px;
+    text-align: center;
+}
+.card-group{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.card{
+    width: 200px;
+    padding: 20px;
+    border-radius: 100px;
+    background: #f9f9f9;
+    border: 1px solid #ccc;
+    margin: 30px;
+    box-shadow: 0 8px 20px rgb(0, 0,0,0.1);
+}
+h3{
+    margin-top: 15px;
+}
+i{
+    font-size: 30px;
+        padding-top: 15px;
+}
+.card:hover{
+    transform: translateY(-10px);
+    transition: 1.10s;
+}
+section{
+    margin-top: 10px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+.about{
+    background: #f9f9f1;
+    padding: 100px 20px;
+}
+.judul-about{
+    margin-bottom: 80px;
+    text-align: center;
+}
+.about-group{
+    display: flex;
+}
+.about-text{
+    margin-top: 80px;
+    margin-left: 100px;
+}
+
+.image img{
+    border-radius: 10px;
+    width: 60%;
+    margin-left: 150px;
+    box-shadow: 0 8px 20px rgb(0, 0,0,0.1);
+}
+.news{
+    padding: 40px;
+    text-align: center;
+}
+.card-news{
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+.id-card{
+    margin:20px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgb(0, 0,0,0.1);
+}
+.id-card img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.harga{
+    text-align: left;
+    font-weight: bold;
+    color: #2E7D32;
+}
+.contact{
+    padding: 40px;
+}
+.judul-contact{
+    font-weight: bold;
+    margin-bottom: 130px;
+    text-align: center;
+}
+.email-group{
+    margin-bottom: 8px;
+}
+.grup-contact{
+    justify-content: center;
+    margin-top: 100px;
+    margin-left: 120px;
+}
+.email-group strong{
+    display: block;
+    color: #2E7D32;
+    font-weight: bold;
+    font-size: 20px;
+}
+.icon-group{
+    margin-top: -200px;
+    margin-left:80px;
+}
+.icon{
+    margin-bottom: 86px;
+    text-align: left;
+    margin-top: -70px;
+}
+i{
+    color: #2E7D32;
+}
+form{
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 20px;
+    margin-left: 650px;
+    margin-right: 100px;
+    margin-top: -320px;
+}
+label{
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+button{
+   background: #2E7D32; 
+   padding: 10px;
+   border-radius: 8px;
+   margin-top: 10px;
+   width: 100%;
+   color: white;
+    font-weight: bold;
+    border: 1px solid #ccc;;
+    margin-bottom: 20px;
+}
+footer{
+    width: 100%;
+    background: black;
+}
+.judul-footer{
+    padding: 30px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+judul-contact{
+color: #333;
+}
+
+
+
+
+
+
+
